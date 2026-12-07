@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digitales Archives - Pankration - Régis RENAULT</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f5f0e1 url('https://www.transparenttextures.com/patterns/old-paper.png') repeat;
+            background-size: 400px;
+            color: #321200;
+            font-family: 'Crimson Text', Georgia, serif;
+            font-size: 18px;
+            line-height: 1.6;
+            padding: 40px 60px;
+            min-height: 100vh;
+        }
+
+        a {
+            color: #6b4a0b;
+            text-decoration: none;
+            border-bottom: 1px dotted #8b6914;
+            transition: all 0.3s ease;
+        }
+        a:hover, a:focus {
+            color: #a67c00;
+            border-bottom: 1px solid #a67c00;
+        }
+        nav a {
+            color: #5c3608;
+            font-weight: 600;
+            letter-spacing: 2px;
+            border-bottom: none;
+            margin: 0 12px;
+        }
+        nav a:hover, nav a:focus {
+            color: #c9a227;
+        }
+
+        button, .btn, a.btn {
+            background: #8b6914;
+            color: #fff !important;
+            padding: 10px 20px;
+            border: 2px solid #6b4a0b;
+            font-family: 'Cinzel', serif;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            display: inline-block;
+            border-bottom: none;
+        }
+        button:hover, .btn:hover, a.btn:hover {
+            background: #a67c00;
+            border-color: #8b6914;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 4px double #8b6914;
+            padding-bottom: 20px;
+        }
+
+        h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 2.0em;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: #4a2600;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.6em;
+    color: #4a2600;
+    margin-bottom: 0px;
+    text-align: center;
+    letter-spacing: 2px;
+    padding-bottom: 0px;  
+}
+
+        h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.15em;
+            color: #5c3608;
+            margin: 1.4em 0 0.6em;
+            letter-spacing: 1px;
+        }
+
+        nav {
+            text-align: center;
+            margin: 30px 0;
+            padding: 15px;
+            background: rgba(139,105,20,0.1);
+            border-top: 2px solid #8b6914;
+            border-bottom: 2px solid #8b6914;
+            font-variant: small-caps;
+        }
+
+        .section {
+            background: rgba(255,255,240,0.85);
+            padding: 30px 40px;
+            margin: 40px auto;
+            max-width: 900px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+            border: 1px solid #c9b28b;
+            border-radius: 8px;
+        }
+
+        p {
+            text-align: justify;
+            hyphens: auto;
+            margin-bottom: 1.2em;
+        }
+
+        header p {
+            text-align: center !important;
+            margin: 10px 0 0 0;
+            font-size: 1.15em;
+            color: #633000;
+            letter-spacing: 1px;
+        }
+
+        /* Liste d’archives */
+        .archives-list {
+            list-style: none;
+            padding: 0;
+            margin: 1em 0 0;
+        }
+        .archives-list li {
+            margin: 0 0 1.1em;
+            padding: 14px 18px;
+            background: rgba(139,105,20,0.06);
+            border-left: 3px solid #8b6914;
+            border-radius: 4px;
+        }
+        .archives-list li strong {
+            font-family: 'Cinzel', serif;
+            font-size: 0.95em;
+            letter-spacing: 0.5px;
+            color: #4a2600;
+            display: block;
+            margin-bottom: 4px;
+        }
+        .archives-list li span.meta {
+            font-size: 0.9em;
+            color: #633000;
+            font-style: italic;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        footer {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            margin-top: 60px;
+            padding: 30px;
+            font-size: 0.9em;
+            color: #633000;
+            border-top: 3px double #8b6914;
+            font-variant: small-caps;
+            letter-spacing: 2px;
+        }
+        footer p { margin: 0; }
+
+        @media (max-width: 900px) {
+            h1 { font-size: 1.75em; }
+            h2 { font-size: 1.45em; }
+        }
+        @media (max-width: 640px) {
+            h1 { font-size: 1.55em; letter-spacing: 2px; }
+            h2 { font-size: 1.35em; }
+            body { padding: 20px 15px; font-size: 17px; }
+            .section { padding: 25px 20px; }
+            nav a { display: inline-block; margin: 6px 8px; }
+        }
+        @media (max-width: 480px) {
+            h1 { font-size: 1.4em; }
+            h2 { font-size: 1.25em; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>Digitales Archives - Pankration - Régis RENAULT</h2>
+    
+</header>
+
+<div class="section" id="accueil">
+    <h2>Disclaimer</h2>
+    <p>This page provides a selection of hyperlinks to publicly accessible digital archival documents relating to the history of Pankration and its founder, Régis Renault.</p>
+
+<p>The resources listed below are third-party content over which the publisher of this website has no editorial control and for which it accepts no responsibility. These links are provided solely for documentary, historical and general informational purposes.</p>
+
+<p>The publisher does not intend to endorse, support or claim ownership of any allegations, opinions or facts reported in these external publications. Readers should be aware that some of these documents reflect subjective viewpoints or contain information that may be disputed by the individuals mentioned therein. Users are therefore advised to exercise their own judgement and critical discernment when consulting these materials.  </p>
+</div>
+
+<div class="section" id="archives">
+    
+
+    <ul class="archives-list">
+      
+        <li>
+            <strong>Régis Renault: From Brancaille to Modern Pankration</strong>
+            <span class="meta">Lukas ROTH</span>
+            <a href="https://archive.org/details/regis_renault_from_brancaille_to_modern_pankration" target="_blank" rel="noopener">
+                View the document (external link)
+            </a>
+        </li></ul>
+        <ul class="archives-list">
+
+        <li>
+            <strong>Regis Renault Alias Caym The Journey Of A Fighter</strong>
+            <span class="meta">Edyta CZECHOWICZ</span>
+            <a href="https://archive.org/details/regis-renault-alias-caym-the-journey-of-a-fighter_202612" target="_blank" rel="noopener">
+                View the document (external link)
+            </a>
+        </li>
+    </ul>
+        <ul class="archives-list">
+
+        <li>
+            <strong>Regis Renault: Sur les traces du combattant français devenu maître occulte</strong>
+            <span class="meta">Dark South Magazine</span>
+            <a href="https://archive.org/details/dark_south_regis_renault" target="_blank" rel="noopener">
+                View the document (external link)
+            </a>
+        </li></ul>
+
+        <ul class="archives-list">
+
+        <li>
+            <strong>Bertrand Boyer, la plume qui a dérangé Marseille</strong>
+            <span class="meta">La Gazette Phocéenne</span>
+            <a href="https://archive.org/details/bertrand-boyer-portrait" target="_blank" rel="noopener">
+                View the document (external link)
+            </a>
+        </li>
+    </ul>
+	
+	<ul class="archives-list">
+
+        <li>
+            <strong>The Controversies Surrounding Régis Renault</strong>
+            <span class="meta">Julius VERBEKE</span>
+            <a href="https://archive.org/details/the-controversies-surrounding-regis-renault" target="_blank" rel="noopener">
+                View the document (external link)
+            </a>
+        </li>
+    </ul>
+	<ul class="archives-list">
+
+        <li>
+            <strong>Pancrace en France : une renaissance moderne</strong>
+            <span class="meta">Malik Ayadi</span>
+            <a href="https://archive.org/details/histoire_du_pancrace_en_france" target="_blank" rel="noopener">
+                View the document (external link)
+            </a>
+        </li>
+    </ul>
+	
+	<ul class="archives-list">
+
+        <li>
+            <strong>Histoire du pancrace en France</strong>
+            <span class="meta">Sébastien Gallot</span>
+            <a href="https://archive.org/details/ouvrage_historique_pancrace_france" target="_blank" rel="noopener">
+                View the document (external link)
+            </a>
+        </li>
+    </ul>
+	
+</div>
+
+<footer>
+    <p>&copy; 2023 Nederlands Nationaal Instituut voor Onderzoek in de Geschiedenis en de Menswetenschappen</p>
+</footer>
+
+<script type="text/javascript">
+var sc_project=13380027; 
+var sc_invisible=1; 
+var sc_security="4ca3285c"; 
+</script>
+<script type="text/javascript"
+src="https://www.statcounter.com/counter/counter.js"
+async></script>
+<noscript><div class="statcounter"><a title="Web Analytics"
+href="https://statcounter.com/" target="_blank"><img
+class="statcounter"
+src="https://c.statcounter.com/13380027/0/4ca3285c/1/"
+alt="Web Analytics"
+referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+
+</body>
+</html>
